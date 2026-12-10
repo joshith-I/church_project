@@ -55,6 +55,7 @@ div.about h1, .about2 h1, .about3 h1, .about4 h1{
     padding: 10px 15px;
     border: 3px solid var(--c-goldenrod);
     text-align: justify;
+    text-justify: inter-word;
     font-size: 16px;
     color: var(--c-text);
 }
@@ -89,7 +90,6 @@ div.about h1, .about2 h1, .about3 h1, .about4 h1{
     margin: 5px 0 0 0;
 }
 
-
 /*Tablet and phone: one column. Photo and text both span the full width of the
   same gutter, so their edges line up with the heading above them.*/
 @media (max-width: 900px){
@@ -121,7 +121,9 @@ div.about h1, .about2 h1, .about3 h1, .about4 h1{
     .saint, .pic2, .pic3, .pic4{
         flex: 0 0 auto;
         margin: 0;
-        text-align: left;
+        text-align: justify;
+        text-justify: inter-word;
+        padding: 10px 12px;
     }
     .info-section{
         flex-direction: column;
@@ -131,13 +133,14 @@ div.about h1, .about2 h1, .about3 h1, .about4 h1{
 @media (max-width: 480px){
     .saint, .pic2, .pic3, .pic4{
         font-size: 15px;
+        padding: 10px;
     }
     .info-box h2{
         font-size: 34px;
     }
 }
 
-/*Tamil: slightly roomier lines; justified text leaves wide gaps in Tamil, so keep it left-aligned*/
+/*Tamil: justified spacing can be uneven in Tamil, so keep it left-aligned*/
 html[lang="ta"] .saint, html[lang="ta"] .pic2, html[lang="ta"] .pic3, html[lang="ta"] .pic4{
     text-align: left;
 }
