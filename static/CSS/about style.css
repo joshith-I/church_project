@@ -140,7 +140,16 @@ div.about h1, .about2 h1, .about3 h1, .about4 h1{
     }
 }
 
-/*Tamil: justified spacing can be uneven in Tamil, so keep it left-aligned*/
+/*Tamil: avoid stretched word spacing and give stacked glyphs more room*/
 html[lang="ta"] .saint, html[lang="ta"] .pic2, html[lang="ta"] .pic3, html[lang="ta"] .pic4{
     text-align: left;
+}
+html[lang="ta"] .saint p, html[lang="ta"] .pic2 p, html[lang="ta"] .pic3 p, html[lang="ta"] .pic4 p{
+    text-align: left;
+    line-height: 1.9;
+}
+@media (max-width: 480px){
+    html[lang="ta"] .saint, html[lang="ta"] .pic2, html[lang="ta"] .pic3, html[lang="ta"] .pic4{
+        font-size: 16px;
+    }
 }
